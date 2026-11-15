@@ -2931,6 +2931,7 @@
         {
             "type": "Feature",
             "properties": {
+                "rating": "7.5",
                 "row": "E",
                 "seat": "5"
             },
@@ -3409,6 +3410,7 @@
         {
             "type": "Feature",
             "properties": {
+                "rating": "9.5",
                 "row": "F",
                 "seat": "12"
             },
@@ -3705,6 +3707,7 @@
         {
             "type": "Feature",
             "properties": {
+                "rating": "5",
                 "row": "G",
                 "seat": "5"
             },
@@ -4197,6 +4200,7 @@
         {
             "type": "Feature",
             "properties": {
+                "rating": "9.75",
                 "row": "H",
                 "seat": "13"
             },
